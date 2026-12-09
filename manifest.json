@@ -1,0 +1,14 @@
+{
+  "version": "0.1.0",
+  "provider_type": "excedo-dns",
+  "access_provider_type": "excedo-dns",
+  "capability": "dns",
+  "protocol_version": 4,
+  "binary": "excedo-dns.exe",
+  "icon": "icon.png",
+  "usages": [
+    "dns"
+  ],
+  "display_name_key": "plugin.excedo-dns.name",
+  "description": "ACME DNS-01 via Excedo."
+}

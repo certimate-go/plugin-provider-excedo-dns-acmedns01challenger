@@ -1,0 +1,7 @@
+{
+  "plugin.excedo-dns.name": "Excedo",
+  "plugin.excedo-dns.description": "通过 Excedo 完成 ACME DNS-01 验证。",
+  "plugin.excedo-dns.access.apiKey": "API 密钥",
+  "plugin.excedo-dns.access.apiUrl": "API URL",
+  "plugin.excedo-dns.config.httpTimeout": "HTTP 超时"
+}

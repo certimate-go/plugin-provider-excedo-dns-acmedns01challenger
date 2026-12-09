@@ -1,0 +1,23 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "excedo-dns",
+  "category": "access",
+  "schema": {
+    "columns": [
+      {
+        "name": "apiKey",
+        "valueType": "secret",
+        "labelKey": "plugin.excedo-dns.access.apiKey",
+        "secret": true,
+        "required": true
+      },
+      {
+        "name": "apiUrl",
+        "valueType": "text",
+        "labelKey": "plugin.excedo-dns.access.apiUrl",
+        "required": true,
+        "inputType": "url"
+      }
+    ]
+  }
+}

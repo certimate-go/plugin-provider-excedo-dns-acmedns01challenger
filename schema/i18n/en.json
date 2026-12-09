@@ -1,0 +1,7 @@
+{
+  "plugin.excedo-dns.name": "Excedo",
+  "plugin.excedo-dns.description": "ACME DNS-01 via Excedo.",
+  "plugin.excedo-dns.access.apiKey": "API key",
+  "plugin.excedo-dns.access.apiUrl": "API base URL",
+  "plugin.excedo-dns.config.httpTimeout": "API request timeout in seconds"
+}
